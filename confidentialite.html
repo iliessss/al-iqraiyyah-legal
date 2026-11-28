@@ -29,7 +29,7 @@ nav a{margin-right:18px;white-space:nowrap}
 Politique de confidentialité
 </h1>
 <p class="date">
-Dernière mise à jour : 23 avril 2026
+Dernière mise à jour : 28 novembre 2026
 </p>
 <section>
 <h2>1. Qui sommes-nous ?</h2>
@@ -47,10 +47,10 @@ Dans le cadre de l'utilisation de notre application, nous sommes amenés à coll
 </p>
 <ul>
 <li><strong>Email</strong> : utilisé pour l'authentification et la récupération de votre compte</li>
-<li><strong>Prénom et nom</strong> : pour personnaliser votre expérience d'apprentissage</li>
+<li><strong>Prénom</strong> : pour personnaliser votre expérience d'apprentissage</li>
 <li><strong>Progression d'apprentissage</strong> : fiches complétées, étoiles obtenues, série (streak)</li>
 <li><strong>Préférences utilisateur</strong> : paramètres de son, de thème, de notifications</li>
-<li><strong>Données de paiement</strong> : si vous achetez l'accès premium, vos informations de paiement sont traitées de manière sécurisée par notre processeur de paiement (nous ne conservons que la référence de transaction)</li>
+<li><strong>Données de paiement</strong> : si vous achetez l'accès premium, le paiement est effectué par l'App Store (Apple) ou Google Play, selon votre appareil. Nous ne recevons ni ne conservons vos coordonnées bancaires : nous conservons uniquement la référence de la transaction et la date d'achat</li>
 <li><strong>Données techniques</strong> : adresse IP, type de navigateur, pour des raisons de sécurité et de prévention de la fraude</li>
 </ul>
 </section>
@@ -62,9 +62,8 @@ Vos données personnelles sont collectées pour les finalités suivantes :
 <ul>
 <li><strong>Fourniture du service</strong> : vous permettre d'accéder à votre compte et de bénéficier de l'application</li>
 <li><strong>Sauvegarde de votre progression</strong> : conserver vos résultats et votre apprentissage entre vos sessions</li>
-<li><strong>Amélioration continue</strong> : analyser l'utilisation de l'application de manière anonymisée pour améliorer l'expérience utilisateur</li>
 <li><strong>Support client</strong> : répondre à vos demandes et vous assister en cas de problème</li>
-<li><strong>Gestion des paiements</strong> : traiter votre achat premium et conserver les justificatifs légaux</li>
+<li><strong>Gestion des achats</strong> : activer votre accès premium après un achat et conserver les justificatifs légaux</li>
 </ul>
 </section>
 <section>
@@ -99,9 +98,10 @@ Vos données personnelles sont accessibles uniquement à :
 <li><strong>Sous-traitants agréés</strong> :
 <ul>
 <li><strong>Supabase</strong> (hébergement de la base de données, région EU pour conformité RGPD)</li>
-<li><strong>Processeur de paiement</strong> (traitement sécurisé des paiements)</li>
-<li><strong>Resend</strong> (envoi d'emails transactionnels)</li>
-<li><strong>Vercel</strong> (hébergement frontend, edge network EU)</li>
+<li><strong>Apple (App Store) et Google (Google Play)</strong> (encaissement des achats effectués dans l'application)</li>
+<li><strong>RevenueCat</strong> (vérification des achats et activation de l'accès premium)</li>
+<li><strong>Brevo</strong> (envoi des emails de confirmation de compte et d'achat)</li>
+<li><strong>Vercel</strong> (hébergement de la version web)</li>
 </ul>
 </li>
 </ul>
@@ -165,7 +165,6 @@ Nous mettons en œuvre toutes les mesures techniques et organisationnelles appro
 <li><strong>Chiffrement TLS/HTTPS</strong> : toutes les communications entre votre appareil et nos serveurs sont chiffrées</li>
 <li><strong>Row Level Security (RLS)</strong> : chaque utilisateur ne peut accéder qu'à ses propres données dans la base de données</li>
 <li><strong>Mots de passe hashés</strong> : vos mots de passe sont chiffrés de manière irréversible (bcrypt)</li>
-<li><strong>Authentification multi-facteurs</strong> : disponible en option pour renforcer la sécurité de votre compte</li>
 </ul>
 </section>
 <section>
